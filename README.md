@@ -29,6 +29,10 @@ npm run check:full  # Local release gate: deploy gate plus cross-browser E2E
 
 Production output is written to `dist/`. Netlify configuration includes the SPA rewrite, cache policy, and security headers.
 
+## GitHub Pages
+
+The [ClassBud 2.0 Pages build](https://dpine8302.github.io/ClassBud/v2/) is served alongside the existing classic site. Build it with `npm run build:pages`, then publish the contents of `dist/` under `v2/` on the Pages publishing branch. The GitHub Pages build uses hash URLs so direct links and refreshes work on a static host. Netlify keeps its existing root URLs.
+
 ## Data and privacy
 
 ClassBud has no account, backend, analytics, or AI service. Schedule, tasks, notes, theme, and reminder preference stay in browser storage. Export creates a validated ClassBud v2 JSON backup.
