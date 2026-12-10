@@ -59,7 +59,7 @@ export function TasksView({ state, onToggleTask, onAddTask, onEditTask, onDelete
     <div className="page page--tasks">
       <header className="page-heading page-heading--with-action">
         <div><p>Plan less. Finish more.</p><h1>Tasks</h1></div>
-        <button className="primary-button" type="button" onClick={onAddTask}><Plus aria-hidden="true" /> New task</button>
+        <button className="primary-button" type="button" aria-label="New task" onClick={onAddTask}><Plus aria-hidden="true" /><span>New task</span></button>
       </header>
       <div className="task-stats" aria-label="Task summary">
         <div><span className="stat-icon" data-tone="blue"><CheckSquare2 aria-hidden="true" /></span><strong>{openCount}</strong><small>Open</small></div>

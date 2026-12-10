@@ -748,7 +748,7 @@ dialog.modal::backdrop { background: rgba(0,0,0,.5); backdrop-filter: blur(5px);
   .page-heading { margin-bottom: 20px; }
   .page-heading h1 { font-size: 28px; line-height: 34px; }
   .page-heading > p, .page-heading > div > p { font-size: 13px; line-height: 18px; }
-  .page-heading--with-action > .primary-button { width: 44px; min-width: 44px; padding: 0; }
+  .page-heading--with-action > .primary-button { width: 44px; min-width: 44px; min-height: 44px; padding: 0; }
   .page-heading--with-action > .primary-button span { display: none; }
   .mobile-tabbar { position: fixed; z-index: 80; right: 10px; bottom: calc(8px + env(safe-area-inset-bottom)); left: 10px; display: grid; grid-template-columns: repeat(4, 1fr); min-height: 62px; padding: 5px; border: 1px solid var(--separator); border-radius: 18px; background: var(--shell); box-shadow: 0 14px 50px rgba(0,0,0,.36); }
   .mobile-tabbar a { display: grid; min-height: 50px; align-content: center; justify-items: center; gap: 2px; border-radius: 13px; color: var(--secondary-strong); font-size: 9px; font-weight: 500; }
@@ -823,7 +823,8 @@ dialog.modal::backdrop { background: rgba(0,0,0,.5); backdrop-filter: blur(5px);
   .inspector-header { position: sticky; z-index: 2; top: 0; background: var(--glass); backdrop-filter: blur(20px); }
   .task-stats { grid-template-columns: 1fr; }
   .task-stats > div { min-height: 64px; }
-  .tasks-toolbar { align-items: flex-end; }
+  .tasks-toolbar { align-items: center; gap: 10px; }
+  .tasks-toolbar > span { white-space: nowrap; }
   .task-row { grid-template-columns: 34px minmax(0,1fr) auto; }
   .task-row__content > span { flex-wrap: wrap; }
   .task-row__actions { opacity: 1; }
